@@ -2,11 +2,12 @@ import { useState } from "react";
 import { Search, UserRound, Heart, ShoppingBag, Menu, X } from "lucide-react";
 import { useCart } from "../../hooks/useCart";
 import "./Navbar.css";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { cart } = useCart();
-
+  // const { cart } = useCart();
+  const { totalItems } = useCart();
   return (
     <header className="navbar">
       <div className="navbar-container">
@@ -35,10 +36,10 @@ function Navbar() {
           </button>
 
           <button aria-label="Shopping cart">
-            <div className="cart-icon">
+            <Link to="/cart" className="cart-icon">
               <ShoppingBag />
-              <span>{cart.length}</span>
-            </div>
+              <span>{totalItems}</span>
+            </Link>
           </button>
         </div>
 
