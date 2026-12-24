@@ -5,7 +5,7 @@ function ProductCard({ product }) {
   return (
     <div className="product-card">
       <div className="product-image">
-        <img src={product.image} alt={product.title} />
+        <img src={product.thumbnail} alt={product.title} />
 
         <span className="product-category">{product.category}</span>
       </div>

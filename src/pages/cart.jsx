@@ -15,11 +15,11 @@ function Cart() {
         <div className="cart-items">
           {cart.map((item) => (
             <div className="cart-item" key={item.id}>
-              <img src={item.image} alt={item.title} />
+              <img src={item.thumbnail} alt={item.title} />
 
               <div className="cart-item-info">
                 <h3>{item.title}</h3>
-                <p>₹{item.price}</p>
+                <p>${item.price}</p>
                 <p>Quantity: {item.quantity}</p>
               </div>
             </div>

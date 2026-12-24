@@ -1,6 +1,5 @@
-import Hero from "../components/layout/Hero";
 import FeaturedProducts from "../components/products/FeaturedProducts";
-
+import Hero from "../components/layout/Hero";
 function Home() {
   return (
     <>
