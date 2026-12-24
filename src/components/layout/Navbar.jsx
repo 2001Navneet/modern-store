@@ -1,10 +1,11 @@
 import { useState } from "react";
 import { Search, UserRound, Heart, ShoppingBag, Menu, X } from "lucide-react";
-
+import { useCart } from "../../hooks/useCart";
 import "./Navbar.css";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const { cart } = useCart();
 
   return (
     <header className="navbar">
@@ -34,7 +35,10 @@ function Navbar() {
           </button>
 
           <button aria-label="Shopping cart">
-            <ShoppingBag />
+            <div className="cart-icon">
+              <ShoppingBag />
+              <span>{cart.length}</span>
+            </div>
           </button>
         </div>
 
